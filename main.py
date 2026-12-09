@@ -6,7 +6,7 @@ assistant offers for being late to work.
 
 import os
 
-LINE = "Sorry I'm late — I gave myself directions with total confidence, and I've only just stopped believing me."
+LINE = "Sorry I'm late — I drafted this apology at 8:59, then spent 20 minutes making it sound sincere."
 
 
 def main() -> None:
